@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+
+# Django
+*.log
+*.pot
+*.mo
+
+# Database
+db.sqlite3
+db.sqlite3-journal
+
+# Environment
+.env
+venv/
+env/
+
+# Static files collected by collectstatic
+/static/
+
+# Media files
+/media/
+
+# IDE files
+.idea/
+.vscode/
